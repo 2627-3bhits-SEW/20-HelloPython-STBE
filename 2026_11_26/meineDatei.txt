@@ -1,0 +1,8 @@
+Ich öffne die Augen und beginne den Tag
+Natürlich mit einer Runde Battle Royale
+Battle Royale mache ich zu meiner Hauptaufgabe
+Meine Mutter nervt mit HausaufgabenHallo aus dem Python Programm!!!!
+Hallo
+weitere
+Zeilen!!
+{'id': 1, 'titel': 'Titanic', 'jahr': 1997, 'land': 'USA', 'NULL': None}(1, 'Titanic', 1997, 'USA')
