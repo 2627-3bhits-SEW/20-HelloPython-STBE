@@ -20,7 +20,7 @@ def main() -> None:
     id, titel, jahr, land = einTupel
     print(f"Film mit ID {id} lautet {titel} und wurde {jahr} in {land} produziert")
     # erzeuge fuer den Film ein Dictionary
-    einDictionary : dict = {}
+    einDictionary : dict = { }
     einDictionary["id"] = id
     einDictionary["titel"] = titel
     einDictionary["jahr"] = jahr
@@ -80,7 +80,7 @@ def main() -> None:
         datei2.write("Hallo aus dem Python Programm!!!!\n")
         datei2.writelines(["Hallo\n","weitere\n","Zeilen!!\n"])
         datei2.write(str(einDictionary))
-        datei2.write(str(einTupel))
+        datei2.write(str(einTupel  ))
         pass
 
 
